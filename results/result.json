@@ -1,0 +1,17 @@
+{
+ "name": "ua_stfpm",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "AUROC below 0.6",
+ "metric": "AUROC",
+ "value": 0.5935,
+ "chance": 0.5,
+ "first10_loss": 0.65311,
+ "last10_loss": 0.11165,
+ "gpu_h": 0.029,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 08:16",
+ "notes": "STFPM (Wang et al. 2021): frozen ImageNet teacher, randomly initialised ResNet-18 student, loss = per-position squared distance of L2-normalised layer1-3 features; score = max of the summed maps; normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
