@@ -21,6 +21,7 @@
 - AUROC: **0.5935** (reference: 0.5)
 - Training loss, first 10 % -> last 10 % of steps: 0.65311 -> 0.11165
 - Re-check with 3x training steps: **pass** - AUROC = 0.8064 (reference 0.5)
+- Re-check with 10x training steps: **pass** - AUROC = 0.8749 (reference 0.5)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
